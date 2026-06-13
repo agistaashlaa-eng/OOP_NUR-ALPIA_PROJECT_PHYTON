@@ -1,0 +1,12 @@
+#Menghitung jumlah keliapatan 4 (-200)
+total = 0
+banyak_data = 0
+
+for i in range(4, 201, 4):
+    print(f"{i}", end=" + " if i < 200 else "") # Menampilkan bilangan
+    total += i
+    banyak_data += 1
+
+print(f"\n\nSelesai.")
+print(f"Banyaknya bilangan kelipatan 4: {banyak_data}")
+print(f"Total jumlah kelipatan 4 dari 1-200 adalah: {total}")

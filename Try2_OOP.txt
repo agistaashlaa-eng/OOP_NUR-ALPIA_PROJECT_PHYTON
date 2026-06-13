@@ -1,0 +1,2 @@
+print("Hello, Dcoder!")
+print("Hai Teman-teman"); print("Selamat Pagi"); print("Salam Sehat");print("Lancar terus otaknya"); print("Encer pikirannya"); print("Tidak pusing saat mengerjakannya"); print("semangat!")

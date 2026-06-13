@@ -1,0 +1,3 @@
+for i in range(5):
+   huruf = chr(65 + i)
+   print(huruf * (i + 1))

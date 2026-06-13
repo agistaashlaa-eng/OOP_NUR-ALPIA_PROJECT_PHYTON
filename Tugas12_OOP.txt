@@ -1,0 +1,10 @@
+# Program pembalik kata milik Lala
+kata = input("Masukkan kata: ")
+
+kata_terbalik = ""  # buat wadah kosong
+
+# looping dari huruf terakhir ke huruf pertama
+for huruf in kata:
+    kata_terbalik = huruf + kata_terbalik  # huruf baru ditaruh di depan
+
+print("Kata setelah dibalik:", kata_terbalik)

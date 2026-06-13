@@ -1,0 +1,12 @@
+
+nama =input
+print("masukan nama")
+
+umur =input("masukan umur;")
+print ("umur")
+
+no_hp =(in)
+print("nomor hp saya")
+
+email =input 
+print
